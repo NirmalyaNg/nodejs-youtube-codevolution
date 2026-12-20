@@ -1,0 +1,5 @@
+[
+  { "id": 10, "name": "James Clear", "country": "USA" },
+  { "id": 20, "name": "Paulo Coelho", "country": "Brazil" },
+  { "id": 30, "name": "Héctor García", "country": "Spain" }
+]
